@@ -380,7 +380,7 @@ export const portfolio: Portfolio = {
       title: "IdeaComm AI",
       description:
         "An AI-powered communication project designed to help people express thoughts or signals clearly and communicate more effectively.",
-      image: "/projects/fullstack-dev.png",
+      image: "/projects/ideacomm-ai.png",
       technologies: ["AI", "Assistive Communication", "Signal Interpretation"],
       githubUrl: "https://github.com/manoj-24-24/IDEACOMMAI.git",
       liveUrl: "https://portfolio-wu9r.onrender.com"
