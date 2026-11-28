@@ -373,7 +373,7 @@ export const portfolio: Portfolio = {
     fileUrl: "/project-documentation.pdf",
     fileName: "Manoj-K-Project-Documentation.pdf",
     meta: ["PDF", "5 pages", "551 KB"],
-    contents: ["QR Shield", "Aegis Guard", "Password Strength Tool", "Full Stack Dev"]
+    contents: ["QR Shield", "Aegis Guard", "Password Strength Tool", "Full Stack Dev", "IdeaComm AI"]
   },
   projects: [
     {
