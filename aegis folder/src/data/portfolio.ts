@@ -377,6 +377,15 @@ export const portfolio: Portfolio = {
   },
   projects: [
     {
+      title: "IdeaComm AI",
+      description:
+        "An AI-powered communication project designed to help people express thoughts or signals clearly and communicate more effectively.",
+      image: "/projects/fullstack-dev.png",
+      technologies: ["AI", "Assistive Communication", "Signal Interpretation"],
+      githubUrl: "https://github.com/manoj-24-24/IDEACOMMAI.git",
+      liveUrl: "https://portfolio-wu9r.onrender.com"
+    },
+    {
       title: "Full Stack Learning Game",
       description:
         "A browser-based learning game I built where players pick a path and clear frontend, backend, cloud and security missions to level up their development skills.",
