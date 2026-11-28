@@ -369,10 +369,10 @@ export const portfolio: Portfolio = {
     title: "The paperwork behind the build.",
     tagline: "root@manoj-k:~$ cat project-documentation.pdf",
     description:
-      "Every project written up like a case file: the problem, the solution, the tech stack, the way it runs, and how the client responded. One PDF, no fluff, no hidden pages.",
+      "Every project written up like a case file: the problem, the solution, how it works, and its key capabilities. One PDF, no fluff, no hidden pages.",
     fileUrl: "/project-documentation.pdf",
     fileName: "Manoj-K-Project-Documentation.pdf",
-    meta: ["PDF", "5 pages", "551 KB"],
+    meta: ["PDF", "6 pages", "559 KB"],
     contents: ["QR Shield", "Aegis Guard", "Password Strength Tool", "Full Stack Dev", "IdeaComm AI"]
   },
   projects: [
