@@ -372,7 +372,7 @@ export const portfolio: Portfolio = {
       "Every project written up like a case file: the problem, the solution, how it works, and its key capabilities. One PDF, no fluff, no hidden pages.",
     fileUrl: "/project-documentation.pdf",
     fileName: "Manoj-K-Project-Documentation.pdf",
-    meta: ["PDF", "6 pages", "559 KB"],
+    meta: ["PDF", "6 pages", "567 KB"],
     contents: ["QR Shield", "Aegis Guard", "Password Strength Tool", "Full Stack Dev", "IdeaComm AI"]
   },
   projects: [
