@@ -372,7 +372,7 @@ export const portfolio: Portfolio = {
       "Every project written up like a case file: the problem, the solution, how it works, and its key capabilities. One PDF, no fluff, no hidden pages.",
     fileUrl: "/project-documentation.pdf",
     fileName: "Manoj-K-Project-Documentation.pdf",
-    meta: ["PDF", "6 pages", "580 KB"],
+    meta: ["PDF", "6 pages", "592 KB"],
     contents: ["QR Shield", "Aegis Guard", "Password Strength Tool", "Full Stack Dev", "IdeaComm AI"]
   },
   projects: [
@@ -383,7 +383,7 @@ export const portfolio: Portfolio = {
       image: "/projects/ideacomm-ai.png",
       technologies: ["AI", "Assistive Communication", "Signal Interpretation"],
       githubUrl: "https://github.com/manoj-24-24/IDEACOMMAI.git",
-      liveUrl: "https://portfolio-wu9r.onrender.com"
+      liveUrl: "https://ideacommai.onrender.com"
     },
     {
       title: "Full Stack Learning Game",
