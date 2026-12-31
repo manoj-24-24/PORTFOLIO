@@ -195,6 +195,11 @@ export const portfolio: Portfolio = {
   ],
   achievements: [
     {
+      title: "WinterHacks",
+      description: "WinterHacks certificate.",
+      image: "/achievements/winter-hacks-certificate.png"
+    },
+    {
       title: "Participated AND Won in IDEATHON in THE NATIONAL COLLEGE 2025",
       description: "Developed a QR safety scanner(QR SHIELD) which will tell whether QR code is safe or not",
       image: "/achievements/W2.JPG"
