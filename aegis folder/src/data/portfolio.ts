@@ -24,6 +24,7 @@ export type AchievementItem = {
   title: string;
   description?: string;
   image?: string;
+  images?: string[];
 };
 
 export type CtfKind = "badge" | "room";
@@ -194,6 +195,14 @@ export const portfolio: Portfolio = {
     }
   ],
   achievements: [
+    {
+      title: "Founder Talks: Journey to Entrepreneur",
+      description: "Pitched my idea, Aegis Guard, to the CEDAT community on MG Road.",
+      images: [
+        "/founder talks/6174997863444714214.jpg",
+        "/founder talks/6174997863444714215 (1).jpg"
+      ]
+    },
     {
       title: "WinterHacks",
       description: "WinterHacks certificate.",

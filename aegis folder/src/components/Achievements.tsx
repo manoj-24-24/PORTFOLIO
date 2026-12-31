@@ -54,7 +54,18 @@ export function Achievements() {
           <div className="space-y-3">
             {portfolio.achievements.map((item) => (
               <div key={item.title} className="overflow-hidden rounded-xl border border-white/10 bg-void/40 text-slate-300">
-                {item.image ? (
+                {item.images?.length ? (
+                  <div className="grid grid-cols-2 gap-2 p-2">
+                    {item.images.map((image) => (
+                      <img
+                        key={image}
+                        src={image}
+                        alt={item.title}
+                        className="aspect-video w-full rounded-lg object-cover"
+                      />
+                    ))}
+                  </div>
+                ) : item.image ? (
                   <img
                     src={item.image}
                     alt={item.title}
