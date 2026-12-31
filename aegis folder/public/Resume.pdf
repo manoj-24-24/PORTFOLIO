@@ -13,94 +13,83 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 5 0 obj
-<< /Length 6961 >>
+<< /Length 6202 >>
 stream
-0.09 0.39 0.54 rg 48 820 499 2.2 re f
-BT 0.07 0.23 0.33 rg /F2 21 Tf 1 0 0 1 48.00 793.00 Tm (MANOJ K) Tj ET
-BT 0.09 0.39 0.54 rg /F2 9.2 Tf 1 0 0 1 48.00 777.00 Tm (BCA Student | Full-Stack Development | Cybersecurity) Tj ET
-BT 0.32 0.40 0.46 rg /F1 7.9 Tf 1 0 0 1 48.00 763.00 Tm (Bengaluru, India | moogle.2416@gmail.com | linkedin.com/in/manoj-k-8883b4381) Tj ET
-0.09 0.39 0.54 RG 0.9 w 48 754.00 m 547 754.00 l S
-BT 0.07 0.23 0.33 rg /F2 10.2 Tf 1 0 0 1 48.00 738.00 Tm (SUMMARY) Tj ET
-0.72 0.79 0.83 RG 0.65 w 48 734.00 m 547 734.00 l S
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 721.00 Tm (Final-year Bachelor of Computer Applications \(BCA\) student at Bangalore University specializing in Full-Stack Development,) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 711.30 Tm (with hands-on knowledge of Python, Java, Linux, Kali Linux, HTML, CSS, JavaScript, Node.js, React \(Vite\), PHP, MySQL, and) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 701.60 Tm (MongoDB. Strong interest in cybersecurity, cloud security, SOC operations, penetration testing, and DevOps, with a) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 691.90 Tm (foundation in operating systems, web technologies, databases, and software development. Seeking an entry-level opportunity) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 682.20 Tm (to apply technical skills, strengthen security and cloud expertise, and contribute to real-world IT and cybersecurity) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8.05 Tf 1 0 0 1 48.00 672.50 Tm (environments.) Tj ET
-BT 0.07 0.23 0.33 rg /F2 10.2 Tf 1 0 0 1 48.00 656.80 Tm (PROJECTS) Tj ET
-0.72 0.79 0.83 RG 0.65 w 48 652.80 m 547 652.80 l S
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 639.80 Tm (Full Stack Dev) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 457.00 640.00 Tm (ROLE-BASED NOTES PLATFORM) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 628.30 Tm (Built a class-notes platform where administrators, teachers, and students contribute real course notes, with) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 618.70 Tm (role-specific permissions for each user group.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 608.10 Tm (GitHub: github.com/manoj-24-24/fullstackdev) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 594.80 Tm (IdeaComm AI) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 471.40 595.00 Tm (COMMUNICATION SUPPORT) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 583.30 Tm (Developed a tool that clarifies an idea or signal into a message in the requested format and checks whether a) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 573.70 Tm (conversation follows the expected communication pattern.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 563.10 Tm (GitHub: github.com/manoj-24-24/IDEACOMMAI) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 549.80 Tm (CommNote) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 489.40 550.00 Tm (TERMINAL UTILITY) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 538.30 Tm (Created a command-line utility for saving and practicing terminal session notes in user-selected formats.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 527.70 Tm (GitHub: github.com/manoj-24-24/COMMNOTE) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 514.40 Tm (Clear-Air-Window) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 442.60 514.60 Tm (WINTERHACKS 2026 | WEMAKEDEVS) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 502.90 Tm (Built a project that predicts suitable outdoor practice windows to help cricket players plan training sessions.) Tj ET
-BT 0.32 0.40 0.46 rg /F1 7.5 Tf 1 0 0 1 48.00 492.30 Tm (Technology: Python, JavaScript, CSS, HTML, Shell, AWS EventBridge, AWS Amplify \(hosting\)) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 482.30 Tm (GitHub: github.com/manoj-24-24/clear-air-window) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 469.00 Tm (UIDAI Data Hackathon) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 460.60 469.20 Tm (HACKATHON PROJECT | 2026) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 457.50 Tm (Built a policy-intelligence dashboard using Aadhaar biometric update data to analyze regional demand, age-based) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 447.90 Tm (patterns, and inter-state disparities for infrastructure planning.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 437.30 Tm (GitHub: github.com/krrish24-prog/aadhaar-biometric-policy-analytics) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 424.00 Tm (Finance Management) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 460.60 424.20 Tm (HACKATHON PROJECT | 2026) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 412.50 Tm (Proposed a family-finance decision support platform for tracking expenses, subscriptions, shared costs, and savings) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 402.90 Tm (goals in one place.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 392.30 Tm (GitHub: github.com/krrish24-prog/HACKATHON) Tj ET
-BT 0.07 0.23 0.33 rg /F2 8.9 Tf 1 0 0 1 48.00 379.00 Tm (QR Shield) Tj ET
-BT 0.32 0.40 0.46 rg /F2 6.8 Tf 1 0 0 1 460.60 379.20 Tm (HACKATHON PROJECT | 2025) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 367.50 Tm (Developed a QR security tool that checks destinations to help protect users from malicious links and unauthorized) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 357.90 Tm (redirects; recognized as a winning project across multiple hackathons.) Tj ET
-BT 0.09 0.39 0.54 rg /F1 7.25 Tf 1 0 0 1 48.00 347.30 Tm (GitHub: github.com/manoj-24-24/QR-SHIELD-) Tj ET
-BT 0.07 0.23 0.33 rg /F2 10.2 Tf 1 0 0 1 48.00 333.00 Tm (TECHNICAL SKILLS) Tj ET
-0.72 0.79 0.83 RG 0.65 w 48 329.00 m 547 329.00 l S
-BT 0.12 0.18 0.23 rg /F1 7.75 Tf 1 0 0 1 48.00 316.00 Tm (Programming: Python, Java, C, Data Structures and Algorithms in C | Web and Databases: JavaScript, HTML, CSS, PHP, Node.js,) Tj ET
-BT 0.12 0.18 0.23 rg /F1 7.75 Tf 1 0 0 1 48.00 306.70 Tm (React, MySQL, MongoDB | Cybersecurity and Cloud: Linux, Kali Linux, Nmap, Wireshark, Cisco Packet Tracer, AWS, CTF practice) Tj ET
-BT 0.07 0.23 0.33 rg /F2 10.2 Tf 1 0 0 1 48.00 292.40 Tm (ACHIEVEMENTS) Tj ET
-0.72 0.79 0.83 RG 0.65 w 48 288.40 m 547 288.40 l S
-BT 0.12 0.18 0.23 rg /F2 8.1 Tf 1 0 0 1 48.00 275.40 Tm (Two-Time Hackathon Winner) Tj ET
-BT 0.12 0.18 0.23 rg /F2 8.1 Tf 1 0 0 1 48.00 264.40 Tm (Founder Pitch: Aegis Guard to the CEDAT Community, MG Road) Tj ET
-BT 0.07 0.23 0.33 rg /F2 10.2 Tf 1 0 0 1 48.00 249.40 Tm (EDUCATION) Tj ET
-0.72 0.79 0.83 RG 0.65 w 48 245.40 m 547 245.40 l S
-BT 0.07 0.23 0.33 rg /F2 8.5 Tf 1 0 0 1 48.00 232.40 Tm (Bachelor of Computer Applications \(BCA\)) Tj ET
-BT 0.12 0.18 0.23 rg /F1 8 Tf 1 0 0 1 48.00 220.40 Tm (Bangalore University, Bengaluru | 2024-2027) Tj ET
-0.82 0.86 0.89 RG 0.45 w 48 32.00 m 547 32.00 l S
-BT 0.32 0.40 0.46 rg /F1 7 Tf 1 0 0 1 48.00 19.00 Tm (MANOJ K | RESUME) Tj ET
-BT 0.32 0.40 0.46 rg /F1 7 Tf 1 0 0 1 540.00 19.00 Tm (1) Tj ET
+BT 0.10 0.27 0.39 rg /F2 19 Tf 1 0 0 1 257.64 807.00 Tm (MANOJ.K) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7.25 Tf 1 0 0 1 119.00 787.00 Tm (Bengaluru, India  |  moogle.2416@gmail.com  |  linkedin.com/in/manoj-k-8883b4381) Tj ET
+0.10 0.27 0.39 RG 0.65 w 46 770.00 m 549 770.00 l S
+BT 0.10 0.27 0.39 rg /F2 9.5 Tf 1 0 0 1 46.00 752.00 Tm (SUMMARY) Tj ET
+0.10 0.27 0.39 RG 0.75 w 46 747.00 m 549 747.00 l S
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 735.00 Tm (Final-year Bachelor of Computer Applications \(BCA\) student at Bangalore University specializing in Full-Stack Development, with) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 726.00 Tm (hands-on knowledge of Python, Java, Linux, Kali Linux, HTML, CSS, JavaScript, Node.js, React \(Vite\), PHP, MySQL, and MongoDB.) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 717.00 Tm (Strong interest in cybersecurity, cloud security, SOC operations, penetration testing, and DevOps, with a foundation in) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 708.00 Tm (operating systems, web technologies, databases, and software development. Seeking an entry-level opportunity to apply technical) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 699.00 Tm (skills, strengthen security and cloud expertise, and contribute to real-world IT and cybersecurity environments.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 9.5 Tf 1 0 0 1 46.00 685.00 Tm (PROJECTS) Tj ET
+0.10 0.27 0.39 RG 0.75 w 46 680.00 m 549 680.00 l S
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 668.00 Tm (FULL STACK DEV [ROLE-BASED NOTES PLATFORM]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 657.50 Tm (GitHub: github.com/manoj-24-24/fullstackdev) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 648.30 Tm (- A class-notes platform where administrators, teachers, and students contribute real course notes with role-specific) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 639.50 Tm (permissions.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 626.20 Tm (IDEACOMM AI [COMMUNICATION SUPPORT]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 615.70 Tm (GitHub: github.com/manoj-24-24/IDEACOMMAI) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 606.50 Tm (- Clarifies an idea or signal into a message in the requested format and checks whether a conversation follows the expected) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 597.70 Tm (communication pattern.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 584.40 Tm (COMMNOTE [TERMINAL UTILITY]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 573.90 Tm (GitHub: github.com/manoj-24-24/COMMNOTE) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 564.70 Tm (- A command-line tool for saving and practicing terminal sessions in user-selected note formats.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 551.40 Tm (CLEAR-AIR-WINDOW [WINTERHACKS 2026 | WEMAKEDEVS]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 540.90 Tm (GitHub: github.com/manoj-24-24/clear-air-window) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 531.70 Tm (- Predicts suitable outdoor practice windows to help cricket players plan training sessions.) Tj ET
+BT 0.32 0.39 0.45 rg /F1 7.45 Tf 1 0 0 1 46.00 522.70 Tm (- Technology: Python, JavaScript, CSS, HTML, Shell, AWS EventBridge, AWS Amplify \(hosting\)) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 509.60 Tm (UIDAI DATA HACKATHON [HACKATHON PROJECT - 2026]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 499.10 Tm (GitHub: github.com/krrish24-prog/aadhaar-biometric-policy-analytics) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 489.90 Tm (- Analyzed Aadhaar biometric update data for regional demand hotspots, age-based patterns, and inter-state disparities to) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 481.10 Tm (inform infrastructure planning.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 467.80 Tm (FINANCE MANAGEMENT [HACKATHON PROJECT - 2026]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 457.30 Tm (GitHub: github.com/krrish24-prog/HACKATHON) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 448.10 Tm (- Proposed a family-finance decision support platform for tracking expenses, subscriptions, shared costs, and savings goals in) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 439.30 Tm (one place.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 8.15 Tf 1 0 0 1 46.00 426.00 Tm (QR SHIELD [HACKATHON PROJECT - 2025]) Tj ET
+BT 0.10 0.36 0.51 rg /F1 7 Tf 1 0 0 1 46.00 415.50 Tm (GitHub: github.com/manoj-24-24/QR-SHIELD-) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 406.30 Tm (- Developed a QR security tool to detect malicious destinations and prevent unauthorized redirects.) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.65 Tf 1 0 0 1 46.00 397.30 Tm (- Recognized as a winning project across multiple hackathons.) Tj ET
+BT 0.10 0.27 0.39 rg /F2 9.5 Tf 1 0 0 1 46.00 383.00 Tm (EDUCATION) Tj ET
+0.10 0.27 0.39 RG 0.75 w 46 378.00 m 549 378.00 l S
+BT 0.10 0.27 0.39 rg /F2 8.1 Tf 1 0 0 1 46.00 366.00 Tm (BACHELOR OF COMPUTER APPLICATIONS \(BCA\)) Tj ET
+BT 0.32 0.39 0.45 rg /F1 7.4 Tf 1 0 0 1 46.00 356.00 Tm (Bangalore University  |  Bengaluru  |  2024-2027) Tj ET
+BT 0.10 0.27 0.39 rg /F2 9.5 Tf 1 0 0 1 46.00 341.00 Tm (SKILLS) Tj ET
+0.10 0.27 0.39 RG 0.75 w 46 336.00 m 549 336.00 l S
+BT 0.12 0.16 0.20 rg /F1 7.4 Tf 1 0 0 1 46.00 324.00 Tm (Web Programming Skills: HTML, CSS, JavaScript, PHP, Node.js, React \(Vite\), MySQL, MongoDB | Programming Skills: Python, Java,) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.4 Tf 1 0 0 1 46.00 315.40 Tm (C, DSA in C | Cybersecurity and Cloud Skills: Linux, Kali Linux, Nmap, Wireshark, Cisco Packet Tracer, AWS, AWS EventBridge,) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.4 Tf 1 0 0 1 46.00 306.80 Tm (AWS Amplify, CTF practice) Tj ET
+BT 0.10 0.27 0.39 rg /F2 9.5 Tf 1 0 0 1 46.00 294.20 Tm (ACHIEVEMENTS) Tj ET
+0.10 0.27 0.39 RG 0.75 w 46 289.20 m 549 289.20 l S
+BT 0.12 0.16 0.20 rg /F1 7.5 Tf 1 0 0 1 46.00 277.20 Tm (- Two-Time Hackathon Winner) Tj ET
+BT 0.12 0.16 0.20 rg /F1 7.5 Tf 1 0 0 1 46.00 267.20 Tm (- Founder Pitch: Presented Aegis Guard to the CEDAT community on MG Road) Tj ET
+BT 0.52 0.58 0.63 rg /F1 6.2 Tf 1 0 0 1 485.00 18.00 Tm (Updated resume) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 606.0999999999999 200.65 617.10] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/fullstackdev.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 655.5 194.35 665.50] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/fullstackdev.git) >> >>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 561.0999999999999 193.55 572.10] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/IDEACOMMAI.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 613.6999999999999 187.45 623.70] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/IDEACOMMAI.git) >> >>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 525.6999999999999 186.45 536.70] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/COMMNOTE.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 571.8999999999999 180.55 581.90] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/COMMNOTE.git) >> >>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 480.29999999999995 214.85 491.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/clear-air-window.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 538.8999999999999 208.15 548.90] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/clear-air-window.git) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 435.29999999999995 285.85 446.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/krrish24-prog/aadhaar-biometric-policy-analytics) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 497.09999999999974 277.15 507.10] /Border [0 0 0] /A << /S /URI /URI (https://github.com/krrish24-prog/aadhaar-biometric-policy-analytics) >> >>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 390.29999999999995 197.10 401.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/krrish24-prog/HACKATHON.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 455.2999999999997 190.90 465.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/krrish24-prog/HACKATHON.git) >> >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 345.29999999999995 193.55 356.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/QR-SHIELD-.git) >> >>
+<< /Type /Annot /Subtype /Link /Rect [46 413.4999999999997 187.45 423.50] /Border [0 0 0] /A << /S /URI /URI (https://github.com/manoj-24-24/QR-SHIELD-.git) >> >>
 endobj
 13 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
@@ -113,16 +102,16 @@ xref
 0000000127 00000 n 
 0000000197 00000 n 
 0000000272 00000 n 
-0000007285 00000 n 
-0000007465 00000 n 
-0000007643 00000 n 
-0000007819 00000 n 
-0000008004 00000 n 
-0000008206 00000 n 
-0000008387 00000 n 
-0000008567 00000 n 
+0000006526 00000 n 
+0000006694 00000 n 
+0000006872 00000 n 
+0000007048 00000 n 
+0000007232 00000 n 
+0000007434 00000 n 
+0000007614 00000 n 
+0000007793 00000 n 
 trailer
 << /Size 14 /Root 1 0 R >>
 startxref
-8765
+7991
 %%EOF
